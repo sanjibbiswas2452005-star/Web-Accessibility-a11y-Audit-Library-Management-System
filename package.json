@@ -1,0 +1,26 @@
+{
+  "name": "library-management-system-level8",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:e2e": "playwright test",
+    
+"audit:a11y": "lighthouse http://localhost:4173 --only-categories=accessibility --output=html --output-path=./reports/lighthouse-accessibility.html --chrome-flags=\"--headless\""
+
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "jsdom": "^31.0.1",
+    "lighthouse": "^13.7.0",
+    "playwright": "^1.65.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
